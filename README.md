@@ -9,7 +9,7 @@
 <img src="https://komarev.com/ghpvc/?username=Ariama09&style=for-the-badge&label=✧✦&color=e2d195"> 
  
    ゛<code style="color : lightskyblue">𝐃𝐍𝐈 || 𝐎𝐓𝐇𝐄𝐑.</code> 〃
-   младше 16 
+   младше 15 
    
 <img width="100" height="58" alt="tumblr_9a4c6970e22b6d7ed5a0e8ad98af14e3_a225f21f_100" src="https://github.com/user-attachments/assets/67b196c8-be20-4c08-adbd-4a346ba6af0b" /><img width="100" height="58" alt="tumblr_437b72b80f8b0ff9a89b10d3ca4f9291_d0efab9f_100" src="https://github.com/user-attachments/assets/ba1c07fa-7da4-47bb-b0c5-77bb2be2f320" />![tumblr_f912b7fef6eb06000710e35f2180f1b9_3a1e9dee_100](https://github.com/user-attachments/assets/77715882-7a02-4fce-b78e-a9914f4b55d5)![tumblr_5c970ca55c2ce0673fe0f7330e12eaaa_26df3e61_100](https://github.com/user-attachments/assets/8b36bb66-c571-4a9a-8d08-356336e15764)![tumblr_abcd00843d09baec9b28b62489146a05_6a6f7546_100](https://github.com/user-attachments/assets/e3614d0b-3d5f-48cf-b9c9-c08758b22786)![tumblr_3ae3b37574ed30e87680bae9ff6dab1c_07453b8f_100](https://github.com/user-attachments/assets/f622631f-6570-4f59-ba3a-64ae5c055f00)![tumblr_2a1b5ef48103bae3693a3d4dc8b28142_ec2fecdb_100](https://github.com/user-attachments/assets/0577d92a-5f6e-4335-9e2e-f1d84c25e6c3)
 
