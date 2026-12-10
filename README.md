@@ -1,8 +1,8 @@
+
 <div align="center">
 
 
-<img width="800" height="650" alt="Picsart_26-12-10_13-04-27-101" src="https://github.com/user-attachments/assets/e8a9daca-c46a-4da1-986b-8db969c9d404" />
-
+<img width="800" height="620" alt="Picsart_26-12-10_13-11-31-059" src="https://github.com/user-attachments/assets/ae5615be-d225-4806-a6e2-94f67a6f6c6c" />
 
 <div align="center">
 
