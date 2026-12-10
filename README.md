@@ -14,17 +14,8 @@
  
    ゛<code style="color : lightskyblue">𝐃𝐍𝐈 || 𝐎𝐓𝐇𝐄𝐑.</code> 〃
    младше 15 
-   
-
-
-
-
-
-
-
-<img width="540" height="300" alt="67faab808d063763362baa7c1c1b2648" src="https://github.com/user-attachments/assets/63490535-5cca-42f8-bf48-327d5dddee46" />
-
-<img width="99" height="56" alt="tumblr_50d201e416669074e832cc6b1ec8d2f5_4320e41a_100" src="https://github.com/user-attachments/assets/da835bc6-7b77-48e9-9136-76deb9745004" /><img width="99" height="56" alt="tumblr_c5600a1b3ed011a41286594def2442f3_2470d228_100" src="https://github.com/user-attachments/assets/637b19ee-0f11-49cd-bcbd-57570954e046" /><img width="99" height="56" alt="tumblr_909c16b89f5e889c5e91801c51bca5b3_8e0f2e9b_100" src="https://github.com/user-attachments/assets/60c4c76b-acf7-4cab-90d0-2431b81fcfd8" /><img width="99" height="56" alt="tumblr_3fec7338c290d841367dc6d7384011d9_3cd6bb63_100" src="https://github.com/user-attachments/assets/8c024f61-e3f7-4b62-a1bb-fc0407c5d6c3" />
+   <img width="540" height="300" alt="67faab808d063763362baa7c1c1b2648" src="https://github.com/user-attachments/assets/63490535-5cca-42f8-bf48-327d5dddee46" />
+   <img width="99" height="56" alt="tumblr_50d201e416669074e832cc6b1ec8d2f5_4320e41a_100" src="https://github.com/user-attachments/assets/da835bc6-7b77-48e9-9136-76deb9745004" /><img width="99" height="56" alt="tumblr_c5600a1b3ed011a41286594def2442f3_2470d228_100" src="https://github.com/user-attachments/assets/637b19ee-0f11-49cd-bcbd-57570954e046" /><img width="99" height="56" alt="tumblr_909c16b89f5e889c5e91801c51bca5b3_8e0f2e9b_100" src="https://github.com/user-attachments/assets/60c4c76b-acf7-4cab-90d0-2431b81fcfd8" /><img width="99" height="56" alt="tumblr_3fec7338c290d841367dc6d7384011d9_3cd6bb63_100" src="https://github.com/user-attachments/assets/8c024f61-e3f7-4b62-a1bb-fc0407c5d6c3" />
 
 
 
