@@ -7,9 +7,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Ariama09&style=for-the-badge&label=✧✦&color=e2d195" />
 <p>
-  ゛𝐃𝐍𝐈 || 𝐎𝐓𝐇𝐄𝐑. 〃<br>
-  младше 15
-</p>
+
 <img width="540" height="300" alt="67faab808d063763362baa7c1c1b2648" src="https://github.com/user-attachments/assets/63490535-5cca-42f8-bf48-327d5dddee46" />
 
  
